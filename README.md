@@ -219,5 +219,9 @@ GitHub: https://github.com/chaitanyakaki2006
 
 ---
 
-Built with React, FastAPI, Lang
+Built with React, FastAPI, Langchain
+
+## Application Preview
+
+![DocuMind Dashboard](documind-dashboard.png)
 
