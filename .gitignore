@@ -1,0 +1,32 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Frontend
+node_modules/
+dist/
+frontend/node_modules/
+frontend/dist/
+
+# IDE
+.idea/
+.vscode/
+
+# RAG databases and uploaded documents
+chroma_db/
+chrome_db/
+documents/
+conversation_history.db
+*.db
+
+# Logs
+*.log
+frontend_backup/
